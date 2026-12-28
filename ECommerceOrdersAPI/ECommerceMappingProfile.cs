@@ -35,8 +35,10 @@ namespace ECommerceOrdersAPI
                 .ForMember(dest => dest.ProductName,
                     opt => opt.MapFrom(src => src.Product.Name))
                 .ForMember(dest => dest.Quantity,
-                    opt => opt.MapFrom(src => src.Quantity));
-
+                    opt => opt.MapFrom(src => src.Quantity)); //test comment
+            //test
+            
+            //PR Review
         }
     }
 }
